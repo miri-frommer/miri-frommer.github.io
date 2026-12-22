@@ -227,7 +227,7 @@ const translations = {
   about_label: { de: 'Über mich', en: 'About me' },
   about: { de: 'Über mich', en: 'About' },
   about_heading_prefix: { de: 'Hallo, ich bin', en: 'Hi, I am' },
-  about_role: { de: 'Eierlegende Wollmilchsau :)', en: 'Jack-of-all-trades :)' },
+  about_role: { de: 'Art Director.', en: 'Art Director.' },
   about_p1: { de: 'Ich bringe Ideen visuell zum Leben – von verspielten Charakteren bis hin zu durchdachten Lernkonzepten. Meine Arbeit verbindet Ästhetik mit Funktion.', en: 'I bring ideas to life visually — from playful characters to well-considered learning concepts. My work combines aesthetics with function.' },
   about_p2: { de: 'Mit Erfahrung in Grafik, Illustration und Instructional Design helfe ich Unternehmen und Kreativen, ihre Geschichten auf einzigartige Weise zu erzählen.', en: 'With experience in graphic design, illustration and instructional design, I help companies and creatives tell their stories in unique ways.' },
   portfolio_label: { de: 'Ausgewählte Arbeiten', en: 'Selected Works' },

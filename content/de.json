@@ -1,0 +1,138 @@
+{
+  "ui": {
+    "page_title": "Portfolio – Miriam Frommer",
+    "meta_description": "Portfolio von Miriam Frommer: Screendesigns, Illustration, Print, Animation und visuelle Konzepte.",
+    "language_toggle": "Sprache wechseln",
+    "hero_h1_line1": "Design,",
+    "hero_h1_line2": "das vermittelt.",
+    "hero_sub": "Ich bin eine Designerin & Illustratorin mit einer Leidenschaft für E-Learning, Character Design und visuelle Konzepte, die wirken.",
+    "cta_portfolio": "Meine Arbeiten →",
+    "about": "Über mich",
+    "about_label": "Über mich",
+    "about_heading_prefix": "Hallo, ich bin",
+    "about_role": "Art Director.",
+    "about_p1": "Ich bringe Ideen visuell zum Leben – von verspielten Charakteren bis hin zu durchdachten Lernkonzepten. Meine Arbeit verbindet Ästhetik mit Funktion.",
+    "about_p2": "Mit Erfahrung in Grafik, Illustration und Instructional Design helfe ich Unternehmen und Kreativen, ihre Geschichten auf einzigartige Weise zu erzählen.",
+    "portfolio": "Projekte",
+    "portfolio_label": "Ausgewählte Arbeiten",
+    "portfolio_h2": "Projekte",
+    "skills": "Skills",
+    "skills_label": "Was ich mitbringe",
+    "skills_h2": "Skills & Tools",
+    "skills_word_1": "Illustrieren",
+    "skills_word_2": "HTML/CSS/JS",
+    "skills_word_4": "Adobe Photoshop",
+    "skills_word_5": "Design",
+    "skills_word_6": "Claude AI",
+    "skills_word_7": "Barrierefreiheit",
+    "skills_word_8": "Adobe Illustrator",
+    "skills_word_10": "Typesetting",
+    "skills_word_11": "Firefly AI",
+    "skills_word_12": "Adobe After Effects",
+    "skills_word_14": "HeyGen AI",
+    "skills_word_15": "Adobe InDesign",
+    "skills_word_16": "ChatGPT AI",
+    "skills_word_18": "DE Muttersprache",
+    "skills_word_19": "EN fließend",
+    "skills_word_20": "Adobe Premiere Pro",
+    "skills_word_21": "Adobe Character Animator",
+    "skills_word_22": "Marketing",
+    "skills_word_23": "Künstliche Intelligenz",
+    "skills_word_24": "Merchandise",
+    "skills_word_25": "Branding",
+    "skills_word_26": "Videobearbeitung",
+    "skills_word_27": "Motion Design",
+    "skills_word_28": "Game Design",
+    "skills_word_29": "Animationen",
+    "skills_word_30": "Wireframing",
+    "skills_word_31": "Prototyping",
+    "skills_word_33": "Corporate Identity",
+    "skills_word_35": "E-Learning",
+    "skills_word_36": "JP Anfänger",
+    "contact": "Kontakt",
+    "contact_label": "Sag Hallo",
+    "contact_line1": "Lass uns etwas",
+    "contact_line2": "Schönes bauen.",
+    "contact_email": "E-Mail",
+    "contact_phone": "Telefon",
+    "contact_address": "Adresse",
+    "contact_online": "Online",
+    "panorama_hint": "🖱 Ziehen zum Umsehen · Scrollen zum Zoomen",
+    "open_project": "Projekt ansehen",
+    "close_dialog": "Projekt schließen",
+    "video_unsupported": "Dein Browser unterstützt keine Videowiedergabe.",
+    "footer_text": "© 2026 Miriam Frommer · Mit ♡ und Claude AI gestaltet · Alle Rechte vorbehalten."
+  },
+  "projects": {
+    "screendesigns": {
+      "category": "Instructional Design",
+      "title": "Screendesigns",
+      "summary": "E-Learning Screendesigns für Firmen und Themen aller Art. Ein kurzer Überblick über meine beruflichen Schwerpunkte der letzten Jahre.",
+      "detail": [
+        "Ob E-Learning, Website oder PowerPoint: In den letzten fünf Jahren habe ich für die unterschiedlichsten Kund*innen und Themen Screendesigns entwickelt. Kein Projekt war wie das andere – genau das macht die Arbeit für mich spannend.",
+        "Ich arbeite mich schnell in neue Styleguides ein, baue Design-Bibliotheken auf, recherchiere und bearbeite Bildmaterial und erstelle oder optimiere Grafiken. Aus vielen einzelnen Bausteinen entsteht so ein stimmiges Design, das Inhalte klar vermittelt und gleichzeitig gut aussieht.",
+        "Dabei habe ich immer Gestaltung, Didaktik und Nutzerfreundlichkeit im Blick. Je nach Projekt übernehme ich auch konzeptionelle Aufgaben, entwickle Ideen für die Umsetzung und denke Inhalte von Anfang an mit.",
+        "Häufig endet meine Arbeit nicht beim Design: Viele Trainings setze ich direkt in Autorentools als interaktive E-Learnings um oder ergänze sie durch passende Videos. Auch barrierefreie Gestaltung gehört für mich selbstverständlich dazu und ist ein Bereich, in dem ich viel Erfahrung gesammelt habe."
+      ],
+      "gallery": "row:2|Bilder/screendesigns-03.jpg, Bilder/screendesigns-04.jpg|row:3|Bilder/screendesigns-02.jpg, Bilder/screendesigns-05.jpg,Bilder/screendesigns-06.jpg|row:2|Bilder/screendesigns-powerpoint.jpg, Bilder/screendesigns-login.png|text:Hier unten sieht man mein erstes Experiment mit einem 2D-gezeichneten 360°-Raum für ein E-Learning zum Thema Geldwäsche auf einem Stand ohne Interaktionen. Viel Spaß beim Umschauen!|row:1|pano:Bilder/screendesigns-360-grad.png"
+    },
+    "character-design": {
+      "category": "Illustrationen",
+      "title": "Character Design & Fanart",
+      "summary": "Ob im E-Learning-Kontext oder privat ist egal – Charaktere gestalten macht immer Spaß. Vom Menschen über Tiere bis zum Koffer ist alles dabei.",
+      "detail": [
+        "Charaktere zu gestalten ist für mich wahrscheinlich der schönste Teil meiner Arbeit. Umso mehr freue ich mich, dass ich das, was ich privat am liebsten mache, auch beruflich einsetzen durfte. Dabei arbeite ich gerne in ganz unterschiedlichen Stilen und habe besonders viel Spaß daran, Figuren eine eigene Persönlichkeit zu geben.",
+        "Kund*innen haben oft geschätzt, dass die Avatare nicht generisch wirkten und keine austauschbaren Stock-Figuren waren. Stattdessen entstanden individuelle Charaktere, die genau zu den jeweiligen Unternehmen, Themen und Zielgruppen passten. Sie konnten vermitteln, worauf es im Arbeitsalltag ankommt, welche Fehler passieren können und wie man mit Herausforderungen umgeht. Manche waren etwas ungeschickt, zu sorglos oder machten typische Anfängerfehler – also ganz ähnlich wie wir alle. Im Laufe der Trainings entwickelten sie sich dann Schritt für Schritt zu echten Expertinnen.",
+        "Die Galerie zeigt zunächst eine Auswahl von Charakteren, die ich im beruflichen Kontext entwickeln durfte. Weiter unten folgen einige private Illustrations- und Character-Design-Projekte aus den vergangenen Jahren, in denen ich neue Stile, Ideen und Figuren ausprobiert habe.",
+        "Wichtig zu erwähnen: Darunter befinden sich auch einige Fanarts, die ich aus Spaß an der Freude und ohne kommerzielle Absicht erstellt habe. Sie sind alle rein privat entstanden, teilweise schon vor vielen Jahren, und wurden nie für kommerzielle Zwecke genutzt oder veröffentlicht."
+      ],
+      "gallery": "row:3|Bilder/illus-illustrator.jpg, Bilder/illus-real.jpg, Bilder/illus-wilma.jpg|row:2|Bilder/illus-gross-Infografik.png, Bilder/illus-gross-teamshg.png|row:1|Bilder/illus-gross-lemon.png|text:Es folgen jetzt private Character-Designs und Fanarts:|row:3|Bilder/illus-zeichnung-09.jpg, Bilder/illus-zeichnung-04.jpg, Bilder/illus-zeichnung-07.jpg|row:3|Bilder/illus-zeichnung-12.jpg, Bilder/illus-zeichnung-11.jpg, Bilder/illus-zeichnung-01.jpg|row:3|Bilder/illus-zeichnung-10.jpg, Bilder/illus-zeichnung-02.jpg, Bilder/illus-zeichnung-08.jpg|row:3|Bilder/illus-zeichnung-05.jpg, Bilder/illus-zeichnung-03.jpg, Bilder/illus-zeichnung-13.jpg"
+    },
+    "printpublikationen": {
+      "category": "Print & Marketing",
+      "title": "Druckpublikationen",
+      "summary": "Ein paar klebrige Sticker, ein frisch gedrucktes Magazin, oder eine drei Meter hohe Messewand – Einfach schön, etwas Gestaltetes anfassen zu können.",
+      "detail": [
+        "Ein Glück für mich, dass Printmedien trotz der Digitalisierung nie ganz verschwunden sind – Mein erster realistischer Berufswunsch war Mediendesignerin. Ich liebe es, am Ende etwas Greifbares in den Händen zu halten. Es hat einfach etwas Besonderes, ein Projekt nicht nur auf dem Bildschirm zu sehen, sondern als echtes Produkt vor sich zu haben.",
+        "In den vergangenen Jahren durfte ich die unterschiedlichsten Druckprodukte gestalten, für den Druck vorbereiten und bis zur Produktion begleiten. Dazu gehörten unter anderem Messestände, Flyer, Visitenkarten, Broschüren, Magazine, Stickerbögen, Goodies, Flaschen und viele weitere Formate. Jedes Medium bringt eigene Anforderungen mit sich – von Material und Format bis hin zu Farbprofilen und Druckverfahren.",
+        "Besonders spannend finde ich dabei den Moment, wenn aus einer digitalen Datei ein reales Objekt wird. Zu sehen, wie aus einer Idee etwas entsteht, das Menschen anfassen, mitnehmen oder sogar über Jahre hinweg nutzen können, macht für mich nach wie vor einen großen Teil der Faszination von Gestaltung aus."
+      ],
+      "gallery": "row:3|Bilder/print-magazine-07.jpg, Bilder/print-magazine-06.jpg, Bilder/print-magazine-05.jpg|row:3|Bilder/print-magazine-04.jpg, Bilder/print-magazine-03.jpg, Bilder/print-magazine-02.jpg|row:1|Bilder/print-whitepaper.png|row:2|Bilder/print-legends-vorschau.png, Bilder/print-legends-foto.png|row:2|Bilder/print-ecs-vorschau.png, Bilder/print-ecs-foto.png|row:2|Bilder/print-partnermesse-vorschau.png, Bilder/print-partnermesse-foto.png|row:2|Bilder/print-bottle-vorschau.png, Bilder/print-bottle-foto.png|row:2|Bilder/print-stickerboegen.png, Bilder/print-sticker-strategie.png"
+    },
+    "mutismus": {
+      "category": "Soziales Engagement",
+      "title": "Mutismus Selbsthilfe Deutschland e.V.",
+      "summary": "Hier unterstütze ich in der Kommunikation durch Grafiken und als Setzerin für Prints wie Broschüren und Messewände.",
+      "detail": [
+        "Mutismus ist eine Kommunikationsstörung, bei der betroffene Menschen in bestimmten Situationen oder gegenüber bestimmten Personen nicht sprechen können, obwohl sie körperlich dazu in der Lage wären. Der Mutismus Selbsthilfe Deutschland e. V. setzt sich dafür ein, Betroffene und Angehörige zu informieren, zu vernetzen und das Bewusstsein für das Thema in der Öffentlichkeit zu stärken.",
+        "Seit 2024 unterstütze ich den Verein ehrenamtlich in der visuellen Kommunikation. Dazu gehören Illustrationen für den Webauftritt ebenso wie die Gestaltung und der Satz von Broschüren, Roll-ups und weiteren Materialien für Veranstaltungen und Informationsangebote.",
+        "Besonders wichtig war dabei, an bereits bestehende Gestaltungselemente anzuknüpfen. Statt einen völlig neuen Stil einzuführen, habe ich vorhandene Grafiken und Illustrationen aufgegriffen und weitergeführt, sodass neue Materialien sich nahtlos in das bestehende Erscheinungsbild des Vereins einfügen.",
+        "Bei der abgebildeten Broschüre war ich als Setzerin tätig. Sie ist für Kinderarztpraxen gedacht und liegt dort als Information aus."
+      ],
+      "gallery": "row:2|Bilder/mutismus-02.png, Bilder/mutismus-03.png|row:1|Bilder/mutismus-04.png"
+    },
+    "animationen": {
+      "category": "Bewegtbild",
+      "title": "Animationen & Videos",
+      "summary": "Social Media Motion Designs und Erklärvideos in After Effects, Keyframe Animationen in Photoshop und KI-generierte Videos online und in Premiere: Das Thema Bewegtbild macht einfach Spaß und erweckt Inhalte zum Leben.",
+      "detail": [
+        "Bewegtbilder sind ein faszinierendes Medium, um Aufmerksamkeit zu schaffen und Inhalte lebendig zu machen. In den letzten Jahren habe ich in diesem Bereich vielfältig experimentiert und mich dabei mit unterschiedlichsten Techniken auseinandergesetzt.",
+        "Ich nutze Motion Design Ideen, um Erklärvideos und Social Media Story-Animationen zu erschaffen. Dafür verwende ich am liebsten Adobe After Effects, da es in diesem mächtigen Tool immer etwas neues zu entdecken gibt. Die Erklärvideos sind besonders im E-Learning-Kontext wertvoll, wo sie dazu beitragen, abstrakte Inhalte greifbar zu machen. Um Keyframe-Animationen zu erstellen habe ich mich schon in mehrere Tools eingearbeitet und Dinge wie die 12 Animationsprinzipien mit großem Interesse gelernt.",
+        "Ein großes Thema ist natürlich auch die Erstellung und Verwendung von KI-generierten Videos und Animationen. Ich experimentiere damit, wie diese Tools sinnvoll eingesetzt werden können, um Produktionsprozesse zu optimieren, ohne dabei die Qualität oder den persönlichen Touch zu verlieren. Dabei geht es nicht darum, komplett auf AI zu setzen, sondern sie intelligent als Werkzeug im Designprozess zu nutzen.",
+        "Jedes Projekt ist eine Gelegenheit, neue Techniken zu lernen und herauszufinden, wie Bewegtbilder am effektivsten Geschichten erzählen können."
+      ],
+      "gallery": ""
+    },
+    "studium": {
+      "category": "Miscellaneous",
+      "title": "Dies und Das aus dem Studium",
+      "summary": "Auch wenn es schon länger als fünf Jahre her ist, möchte ich hier trotzdem Projekte aus meiner Studienzeit zeigen, auf die ich heute noch ein bisschen Stolz bin.",
+      "detail": [
+        "Das erste Projekt war die Chore Alarm App aus einem iOS-App-Development-Kurs. Zusammen mit einem Kommilitonen habe ich eine App entwickelt, die Nutzende an ihre täglichen Aufgaben zu Hause erinnern soll – Blumen gießen, Bad putzen, Müll rausbringen. Hier habe ich nicht nur Grafiken und Oberfläche gestaltet, sondern auch die App selbst in SwiftUI programmiert.",
+        "Das zweite Projekt zeigt Grafiken aus einem interdisziplinären Semesterprojekt mit dem Schwerpunkt Game Design. Hier bin ich das erste Mal mit Adobe After Effects und SVG-Animationen in Berührung gekommen und habe mich direkt verliebt. Auch wenn am Ende wegen Komplikationen kein echtes Spiel entstanden ist, gab es wenige Projekte im Studium, bei denen ich so viel gelernt habe.",
+        "Anschließend das letzte Projekt: Ein Instagram-Account, auf dem ich und eine Freundin während dem Studium etwas tiefer in die Welt des Social Media eintauchen wollten. Wir haben individuell angefertigte Comic-Illustrationen von Menschen in ihren gewünschten Comic-Stilen erstellt. Hier habe ich einen kleinen Einblick in unseren Styleguide."
+      ],
+      "gallery": "row:2|Bilder/sonstiges-forever.jpg, Bilder/sonstiges-toons.jpg"
+    }
+  }
+}

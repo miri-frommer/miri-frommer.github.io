@@ -192,6 +192,8 @@ h2 {
 }
 .about-text h2 { margin-bottom: 1.5rem; }
 .about-text p { color: var(--muted); line-height: 1.8; font-size: 1rem; margin-bottom: 1rem; }
+.about-text p:empty { display: none; }
+.about-text [data-i18n-html] { color: var(--muted); line-height: 1.8; font-size: 1rem; }
 .about-visual { position: relative; }
 .about-card { background: var(--cream); border-radius: var(--radius); padding: 2.5rem; text-align: center; position: relative; overflow: hidden; }
 .about-avatar {
